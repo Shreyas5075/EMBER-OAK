@@ -8,7 +8,7 @@ export const REELS_DATA: ReelItem[] = [
     duration: '0:14',
     views: '48.2k',
     likes: '4.1k',
-    image: '/images/reel-old-fashioned.jpg',
+    image: 'images/reel-old-fashioned.jpg',
     credit: 'Shot on-site by Shreyas Ghag',
     cameraSpec: '35mm f/1.4 • 120fps Bar Slow-Mo',
     caption:
@@ -22,7 +22,7 @@ export const REELS_DATA: ReelItem[] = [
     duration: '0:19',
     views: '72.9k',
     likes: '6.8k',
-    image: '/images/reel-ribeye-sear.jpg',
+    image: 'images/reel-ribeye-sear.jpg',
     credit: 'Shot on-site by Shreyas Ghag',
     cameraSpec: '50mm Macro • Open Hearth Flame Grade',
     caption:
@@ -36,7 +36,7 @@ export const REELS_DATA: ReelItem[] = [
     duration: '0:24',
     views: '61.4k',
     likes: '5.3k',
-    image: '/images/reel-friday-vibe.jpg',
+    image: 'images/reel-friday-vibe.jpg',
     credit: 'Shot on-site by Shreyas Ghag',
     cameraSpec: '24mm Anamorphic • Candlelight ISO',
     caption:
@@ -50,7 +50,7 @@ export const REELS_DATA: ReelItem[] = [
     duration: '0:16',
     views: '53.7k',
     likes: '4.9k',
-    image: '/images/reel-tiramisu-finish.jpg',
+    image: 'images/reel-tiramisu-finish.jpg',
     credit: 'Shot on-site by Shreyas Ghag',
     cameraSpec: '85mm Portrait • Chiaroscuro Key Light',
     caption:

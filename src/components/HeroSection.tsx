@@ -14,7 +14,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenBookingModal }) 
       {/* Full-bleed culinary photography background */}
       <div className="absolute inset-0">
         <img
-          src="/images/hero-cocktail-oak.jpg"
+          src="images/hero-cocktail-oak.jpg"
           alt="Ember & Oak signature smoked amber craft cocktail on charred oak"
           className="h-full w-full object-cover object-[70%_center] opacity-85 sm:object-right"
         />

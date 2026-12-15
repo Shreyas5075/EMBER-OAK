@@ -84,7 +84,7 @@ export const PrivateDiningSection: React.FC = () => {
           <div className="flex flex-col justify-between overflow-hidden rounded-3xl border border-stone-800 bg-[#1C1917] lg:col-span-5">
             <div className="relative h-72 overflow-hidden sm:h-80">
               <img
-                src="/images/private-dining.jpg"
+                src="images/private-dining.jpg"
                 alt="The Oak Cellar private dining table at Ember & Oak Liverpool"
                 loading="lazy"
                 className="h-full w-full object-cover"
