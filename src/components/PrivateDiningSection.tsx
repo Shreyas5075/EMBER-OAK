@@ -61,7 +61,7 @@ export const PrivateDiningSection: React.FC = () => {
   return (
     <section
       id="private-dining"
-      className="relative border-b border-stone-800/80 bg-[#151210] py-20 sm:py-28"
+      className="scroll-mt-16 relative border-b border-stone-800/80 bg-[#151210] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}

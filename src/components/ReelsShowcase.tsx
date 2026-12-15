@@ -16,9 +16,13 @@ import { MenuCourse, ReelItem } from '../types';
 
 interface ReelsShowcaseProps {
   onSelectCourseFromReel: (course: MenuCourse) => void;
+  onOrderFromReel: (menuItemId: string) => void;
 }
 
-export const ReelsShowcase: React.FC<ReelsShowcaseProps> = ({ onSelectCourseFromReel }) => {
+export const ReelsShowcase: React.FC<ReelsShowcaseProps> = ({
+  onSelectCourseFromReel,
+  onOrderFromReel,
+}) => {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [likedIds, setLikedIds] = useState<Record<string, boolean>>({});
   const [activeReelIndex, setActiveReelIndex] = useState<number | null>(null);
@@ -59,7 +63,7 @@ export const ReelsShowcase: React.FC<ReelsShowcaseProps> = ({ onSelectCourseFrom
   return (
     <section
       id="reels"
-      className="relative border-b border-stone-800/80 bg-[#151210] py-20 sm:py-28"
+      className="scroll-mt-16 relative border-b border-stone-800/80 bg-[#151210] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
@@ -359,16 +363,26 @@ export const ReelsShowcase: React.FC<ReelsShowcaseProps> = ({ onSelectCourseFrom
               </div>
 
               <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-stone-800 pt-5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    onOrderFromReel(activeReel.featuredMenuItemId);
+                    setActiveReelIndex(null);
+                  }}
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#D97706] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#12100E] transition-colors hover:bg-[#F59E0B]"
+                >
+                  <Utensils className="h-3.5 w-3.5" />
+                  <span>Customise &amp; Pre-Order</span>
+                </button>
                 <a
                   href="#menus"
                   onClick={() => {
                     onSelectCourseFromReel(activeReel.courseLink);
                     setActiveReelIndex(null);
                   }}
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#D97706] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#12100E] transition-colors hover:bg-[#F59E0B]"
+                  className="inline-flex items-center justify-center rounded-full border border-stone-700 px-4 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-stone-200 transition-colors hover:border-[#D97706] hover:text-[#D97706]"
                 >
-                  <Utensils className="h-3.5 w-3.5" />
-                  <span>View in {activeReel.courseLink}</span>
+                  {activeReel.courseLink}
                 </a>
               </div>
             </div>

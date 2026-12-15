@@ -6,7 +6,7 @@ export const ReservationSection: React.FC = () => {
   return (
     <section
       id="reservations"
-      className="relative border-b border-stone-800/80 bg-[#12100E] py-20 sm:py-28"
+      className="scroll-mt-16 relative border-b border-stone-800/80 bg-[#12100E] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">

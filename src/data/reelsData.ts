@@ -14,6 +14,7 @@ export const REELS_DATA: ReelItem[] = [
     caption:
       'Small-batch rye stirred over crystal-clear hand-cut ice, finished with curling Liverpool oak smoke and flamed blood orange peel.',
     courseLink: 'Signature Cocktails',
+    featuredMenuItemId: 'sc-1',
   },
   {
     id: 'reel-ribeye-sear',
@@ -28,6 +29,7 @@ export const REELS_DATA: ReelItem[] = [
     caption:
       'Hereford bone-in ribeye kissed by 420°C English oak flames, basted tableside with roasted garlic & rosemary brown butter.',
     courseLink: 'Wood-Fired Mains',
+    featuredMenuItemId: 'wm-1',
   },
   {
     id: 'reel-friday-vibe',
@@ -42,6 +44,7 @@ export const REELS_DATA: ReelItem[] = [
     caption:
       'Warm Victorian brickwork, amber coupes clinking, blistered sourdough hitting the table — Friday evenings in Liverpool L1.',
     courseLink: 'Small Plates',
+    featuredMenuItemId: 'sp-1',
   },
   {
     id: 'reel-tiramisu-finish',
@@ -56,6 +59,7 @@ export const REELS_DATA: ReelItem[] = [
     caption:
       'Hand-whipped mascarpone layered over Bold Street roast espresso sponge, finished with single-origin dark chocolate shards.',
     courseLink: 'Weekend Brunch',
+    featuredMenuItemId: 'wb-5',
   },
 ];
 

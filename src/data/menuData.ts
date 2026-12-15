@@ -1,4 +1,4 @@
-import { MenuCourse, MenuItem } from '../types';
+import { MenuCourse, MenuItem, ShopProduct } from '../types';
 
 export const MENU_COURSES: MenuCourse[] = [
   'Small Plates',
@@ -19,6 +19,14 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: [],
     chefPick: true,
     woodFired: true,
+    allergens: ['Gluten', 'Dairy'],
+    prepTime: '8 mins',
+    provenance: 'Wild Hearth Bakery L1 & Halen Môn Sea Salt',
+    pairedItemId: 'sc-2',
+    addOns: [
+      { id: 'extra-butter', label: 'Extra Whipped Marrow Butter', price: 2.5 },
+      { id: 'extra-loaf', label: 'Double Bread Basket', price: 3.5 },
+    ],
   },
   {
     id: 'sp-2',
@@ -30,6 +38,11 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['Vegetarian', 'Gluten-Free'],
     chefPick: true,
     woodFired: true,
+    allergens: ['Dairy', 'Tree Nuts'],
+    prepTime: '12 mins',
+    provenance: 'Ormskirk Market Garden & Ribble Valley Curd',
+    pairedItemId: 'sc-5',
+    addOns: [{ id: 'truffle-honey', label: 'Black Truffle Honey Drizzle', price: 2.5 }],
   },
   {
     id: 'sp-3',
@@ -41,6 +54,11 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['Gluten-Free'],
     chefPick: true,
     woodFired: true,
+    allergens: ['Molluscs', 'Dairy'],
+    prepTime: '10 mins',
+    provenance: 'Orkney Isles Day-Boat Catch',
+    pairedItemId: 'sc-3',
+    addOns: [{ id: 'extra-scallop', label: 'Add 1 Extra Scallop', price: 4.5 }],
   },
   {
     id: 'sp-4',
@@ -50,6 +68,11 @@ export const MENU_ITEMS: MenuItem[] = [
       'Creamy burrata, aged 12-year Modena balsamic, crushed pistachios, and grilled rosemary focaccia.',
     price: 11.5,
     dietary: ['Vegetarian'],
+    allergens: ['Dairy', 'Gluten', 'Tree Nuts'],
+    prepTime: '8 mins',
+    provenance: 'Artisan Apulian Burrata & Bold St. Focaccia',
+    pairedItemId: 'sc-6',
+    addOns: [{ id: 'prosciutto', label: '24-Month Parma Ham Fold', price: 4.0 }],
   },
   {
     id: 'sp-5',
@@ -60,6 +83,10 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 13.5,
     dietary: ['Gluten-Free'],
     woodFired: true,
+    allergens: ['Molluscs', 'Egg'],
+    prepTime: '12 mins',
+    provenance: 'Galician Coast Octopus • Oak Ember Char',
+    pairedItemId: 'sc-3',
   },
   {
     id: 'sp-6',
@@ -70,6 +97,10 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 7.0,
     dietary: ['Vegetarian', 'Gluten-Free'],
     woodFired: true,
+    allergens: ['None'],
+    prepTime: '6 mins',
+    provenance: 'Cheshire Cold-Pressed Rapeseed & Smoked Salt',
+    pairedItemId: 'sc-2',
   },
 
   // WOOD-FIRED MAINS
@@ -84,6 +115,22 @@ export const MENU_ITEMS: MenuItem[] = [
     chefPick: true,
     woodFired: true,
     pairingNote: 'Pairs with Smoked Oak Old Fashioned',
+    pairedItemId: 'sc-1',
+    allergens: ['Dairy'],
+    prepTime: '22 mins',
+    provenance: 'Hereford Pasture Cattle • Aged 28 Days in Himalayan Salt Chamber',
+    variants: [
+      { label: 'Medium Rare (Chef Recommended)', priceDelta: 0 },
+      { label: 'Rare', priceDelta: 0 },
+      { label: 'Medium', priceDelta: 0 },
+      { label: 'Medium Well', priceDelta: 0 },
+    ],
+    addOns: [
+      { id: 'peppercorn', label: 'Green Peppercorn & Cognac Jus', price: 3.5 },
+      { id: 'chimichurri', label: 'Charred Herb Chimichurri', price: 2.5 },
+      { id: 'dripping-chips', label: 'Triple-Cooked Beef Dripping Chips', price: 5.5 },
+      { id: 'truffle-mac', label: 'Black Truffle & Lancashire Mac', price: 6.5 },
+    ],
   },
   {
     id: 'wm-2',
@@ -95,6 +142,14 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['Vegetarian', 'Gluten-Free'],
     chefPick: true,
     woodFired: true,
+    allergens: ['Dairy', 'Soy', 'Tree Nuts'],
+    prepTime: '18 mins',
+    provenance: 'Lancashire Hispi Cabbage & Umbrian Black Truffle Oil',
+    pairedItemId: 'sc-5',
+    addOns: [
+      { id: 'burrata-top', label: 'Top with Warm Burrata', price: 5.0 },
+      { id: 'crispy-shallots', label: 'Crispy Shallot & Herb Crumb', price: 2.0 },
+    ],
   },
   {
     id: 'wm-3',
@@ -105,6 +160,14 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 24.5,
     dietary: ['Gluten-Free'],
     woodFired: true,
+    allergens: ['None'],
+    prepTime: '24 mins',
+    provenance: 'Free-Range Cotswold White Chicken',
+    pairedItemId: 'sc-3',
+    addOns: [
+      { id: 'skin-on-fries', label: 'Rosemary Sea Salt Skin-On Fries', price: 4.5 },
+      { id: 'garlic-aioli', label: 'Smoked Garlic Aioli', price: 2.0 },
+    ],
   },
   {
     id: 'wm-4',
@@ -116,6 +179,11 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['Gluten-Free'],
     chefPick: true,
     woodFired: true,
+    allergens: ['Fish', 'Dairy'],
+    prepTime: '20 mins',
+    provenance: 'Brixham Harbour Line-Caught Bass',
+    pairedItemId: 'sc-6',
+    addOns: [{ id: 'new-potatoes', label: 'Crushed Jersey Royals & Chive Butter', price: 5.0 }],
   },
   {
     id: 'wm-5',
@@ -125,6 +193,11 @@ export const MENU_ITEMS: MenuItem[] = [
       'Hand-rolled egg ribbon pasta, roasted maitake mushrooms, aged Berkswell pecorino, and black peppercorn.',
     price: 22.0,
     dietary: ['Vegetarian'],
+    allergens: ['Gluten', 'Egg', 'Dairy'],
+    prepTime: '16 mins',
+    provenance: 'Freshly Extruded Daily • British Sheep Pecorino',
+    pairedItemId: 'sc-2',
+    addOns: [{ id: 'shaved-truffle', label: 'Fresh Shaved Summer Truffle', price: 7.0 }],
   },
   {
     id: 'wm-6',
@@ -135,6 +208,19 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 74.0,
     dietary: ['Gluten-Free'],
     woodFired: true,
+    allergens: ['Dairy'],
+    prepTime: '28 mins',
+    provenance: 'Center-Cut 35-Day Aged British Beef Fillet',
+    pairedItemId: 'sc-1',
+    variants: [
+      { label: 'Medium Rare (Recommended)', priceDelta: 0 },
+      { label: 'Rare', priceDelta: 0 },
+      { label: 'Medium', priceDelta: 0 },
+    ],
+    addOns: [
+      { id: 'bone-marrow-side', label: 'Roasted Split Bone Marrow', price: 8.5 },
+      { id: 'lobster-butter', label: 'Garlic & Tarragon Bearnaise', price: 3.5 },
+    ],
   },
 
   // SIGNATURE COCKTAILS
@@ -148,6 +234,18 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['Vegetarian', 'Gluten-Free'],
     chefPick: true,
     pairingNote: 'Bar Signature',
+    pairedItemId: 'wm-1',
+    allergens: ['Tree Nuts (Walnut Bitters)'],
+    prepTime: '4 mins',
+    provenance: 'Michter’s Rye, Woodford Reserve & Charred English Oak',
+    variants: [
+      { label: 'House Bourbon & Rye Blend', priceDelta: 0 },
+      { label: 'WhistlePig 10yr Rye Reserve', priceDelta: 5.5 },
+    ],
+    addOns: [
+      { id: 'double-smoke', label: 'Double Cedar & Oak Cloche Smoke', price: 0 },
+      { id: 'marcona-almonds', label: 'Smoked Marcona Almonds Bar Bowl', price: 4.5 },
+    ],
   },
   {
     id: 'sc-2',
@@ -157,6 +255,14 @@ export const MENU_ITEMS: MenuItem[] = [
       'Liverpool dry gin, roasted cacao nib Campari, Carpano Antica Formula, charred blood orange wheel.',
     price: 12.5,
     dietary: ['Vegetarian', 'Gluten-Free'],
+    allergens: ['Sulphites'],
+    prepTime: '3 mins',
+    provenance: 'Small-Batch Botanical Gin & Cacao-Infused Bitter',
+    pairedItemId: 'sp-1',
+    variants: [
+      { label: 'Classic Cacao-Infused', priceDelta: 0 },
+      { label: 'Barrel-Aged Sbagliato (Prosecco Top)', priceDelta: 1.0 },
+    ],
   },
   {
     id: 'sc-3',
@@ -167,6 +273,14 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 13.0,
     dietary: ['Vegetarian', 'Gluten-Free'],
     chefPick: true,
+    allergens: ['None'],
+    prepTime: '4 mins',
+    provenance: 'Oaxacan Artisanal Mezcal & Hearth-Roasted Pineapple',
+    pairedItemId: 'sp-3',
+    variants: [
+      { label: 'Espadin Mezcal (Smoky)', priceDelta: 0 },
+      { label: 'Reposado Tequila (Clean & Crisp)', priceDelta: 0 },
+    ],
   },
   {
     id: 'sc-4',
@@ -176,6 +290,14 @@ export const MENU_ITEMS: MenuItem[] = [
       'Cold-drip Bold Street espresso, salted caramel vodka, toasted tonka bean liqueur, dark cocoa dust.',
     price: 12.5,
     dietary: ['Vegetarian', 'Gluten-Free'],
+    allergens: ['None'],
+    prepTime: '4 mins',
+    provenance: 'Bold Street Neighbourhood Single-Origin Roast',
+    pairedItemId: 'wb-5',
+    variants: [
+      { label: 'Classic Salted Caramel & Tonka', priceDelta: 0 },
+      { label: 'Decaf Cold-Brew Espresso', priceDelta: 0 },
+    ],
   },
   {
     id: 'sc-5',
@@ -185,6 +307,10 @@ export const MENU_ITEMS: MenuItem[] = [
       'Single malt whisky, charred fig reduction, fresh lemon juice, lemon thyme botanical foam.',
     price: 13.0,
     dietary: ['Vegetarian', 'Gluten-Free'],
+    allergens: ['None'],
+    prepTime: '5 mins',
+    provenance: 'Speyside Single Malt & Aquafaba Botanical Foam',
+    pairedItemId: 'sp-2',
   },
   {
     id: 'sc-6',
@@ -194,6 +320,10 @@ export const MENU_ITEMS: MenuItem[] = [
       'Botanical oak distillate, bitter Seville orange aperitif, crisp tonic, torched rosemary sprig (0.0% ABV).',
     price: 8.5,
     dietary: ['Vegetarian', 'Gluten-Free'],
+    allergens: ['None'],
+    prepTime: '3 mins',
+    provenance: 'Non-Alcoholic Botanical Distillate • 0.0% ABV',
+    pairedItemId: 'sp-4',
   },
 
   // WEEKEND BRUNCH
@@ -207,6 +337,11 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: [],
     chefPick: true,
     woodFired: true,
+    allergens: ['Gluten', 'Egg', 'Dairy'],
+    prepTime: '15 mins',
+    provenance: 'Clarence Court Burford Browns & Dry-Aged Bavette',
+    pairedItemId: 'wb-6',
+    addOns: [{ id: 'hash-brown', label: 'Add Crispy Duck Fat Hash Brown', price: 4.0 }],
   },
   {
     id: 'wb-2',
@@ -218,6 +353,10 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['Vegetarian', 'Gluten-Free'],
     chefPick: true,
     woodFired: true,
+    allergens: ['Egg', 'Dairy', 'Sesame', 'Tree Nuts'],
+    prepTime: '14 mins',
+    provenance: 'San Marzano Tomatoes & House Rose Harissa',
+    addOns: [{ id: 'mergeuz', label: 'Add Wood-Fired Merguez Sausage', price: 4.5 }],
   },
   {
     id: 'wb-3',
@@ -228,6 +367,9 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 14.0,
     dietary: ['Vegetarian'],
     woodFired: true,
+    allergens: ['Gluten', 'Dairy', 'Egg'],
+    prepTime: '12 mins',
+    provenance: 'Lancashire Cultivated Oyster Mushrooms',
   },
   {
     id: 'wb-4',
@@ -237,6 +379,9 @@ export const MENU_ITEMS: MenuItem[] = [
       'Coal-charred potato rösti, cured salmon, pickled cucumber ribbons, dill & caper sour cream.',
     price: 15.5,
     dietary: ['Gluten-Free'],
+    allergens: ['Fish', 'Dairy'],
+    prepTime: '12 mins',
+    provenance: 'Oak-Smoked Loch Duart Salmon',
   },
   {
     id: 'wb-5',
@@ -246,6 +391,9 @@ export const MENU_ITEMS: MenuItem[] = [
       'Espresso-mascarpone whip, salted maple butter, poached Yorkshire rhubarb, roasted pecans.',
     price: 13.0,
     dietary: ['Vegetarian'],
+    allergens: ['Gluten', 'Egg', 'Dairy', 'Tree Nuts'],
+    prepTime: '12 mins',
+    provenance: 'Yorkshire Forced Rhubarb & Bold Street Espresso Whip',
   },
   {
     id: 'wb-6',
@@ -255,5 +403,58 @@ export const MENU_ITEMS: MenuItem[] = [
       'Two chilled pours of organic Prosecco with fresh blood orange reduction and torched rosemary.',
     price: 12.0,
     dietary: ['Vegetarian', 'Gluten-Free'],
+    allergens: ['Sulphites'],
+    prepTime: '3 mins',
+    provenance: 'Valdobbiadene Organic Prosecco DOCG',
+  },
+];
+
+export const SHOP_PRODUCTS: ShopProduct[] = [
+  {
+    id: 'shop-voucher',
+    name: 'Ember & Oak Gift Voucher',
+    category: 'Gift Voucher',
+    tagline: 'Instant digital delivery or gold-foil Bold St envelope',
+    description:
+      'Redeemable across wood-fired dining, weekend brunch, and late-night cocktails at 74 Bold Street. Valid for 12 months.',
+    price: 50,
+    image: 'images/reel-friday-vibe.jpg',
+    badge: 'Most Gifted',
+    options: [
+      { label: '£50 Digital E-Voucher', price: 50 },
+      { label: '£100 Digital E-Voucher', price: 100 },
+      { label: '£150 Wax-Sealed Gift Box', price: 150 },
+      { label: '£250 Evening & Wine Experience', price: 250 },
+    ],
+  },
+  {
+    id: 'shop-tasting',
+    name: "Chef's Hearth & Pairing for Two",
+    category: 'Dining Experience',
+    tagline: '6-course tasting experience + cocktail flight for 2',
+    description:
+      'Front-row pass seating with 28-day dry-aged cuts, Orkney scallops, tableside tiramisu, and four paired signature cocktails.',
+    price: 165,
+    image: 'images/reel-ribeye-sear.jpg',
+    badge: 'Experience Box',
+    options: [
+      { label: 'Standard Tasting for Two', price: 165 },
+      { label: 'With Sommelier Wine & Cocktail Flight', price: 225 },
+    ],
+  },
+  {
+    id: 'shop-old-fashioned',
+    name: 'Bottled Smoked Oak Old Fashioned (500ml)',
+    category: 'Bottled Cocktail',
+    tagline: '5 bar-strength pours • Hand-waxed in Liverpool',
+    description:
+      'Our #1 Bold Street bar signature blended with small-batch rye, burnt demerara, and walnut bitters. Includes dehydrated blood orange garnish.',
+    price: 42,
+    image: 'images/reel-old-fashioned.jpg',
+    badge: 'Bar Batch',
+    options: [
+      { label: '500ml Bottle (5 Serves)', price: 42 },
+      { label: 'Gift Duo + 2 Cut-Crystal Rocks Glasses', price: 68 },
+    ],
   },
 ];
